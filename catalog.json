@@ -1,0 +1,14 @@
+{
+  "bundleId": "com.pin.two",
+  "history": [],
+  "latest": {
+    "build": 5,
+    "date": "2026-12-30",
+    "ipaUrl": "https://github.com/Aswoth/playbox-rebuild/releases/download/v0.1.4/two-unsigned.ipa",
+    "notes": "8 个源真实内容、原版分区排版、并行加载进度条、网速电量常驻右上角。红果仍为示例内容。",
+    "sha256": "",
+    "size": 0,
+    "version": "0.1.4"
+  },
+  "name": "Two"
+}
