@@ -7,6 +7,14 @@
       "name": "Two",
       "versions": [
         {
+          "buildVersion": "10",
+          "date": "2026-12-30T00:00:00+08:00",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.9/two-unsigned.ipa",
+          "localizedDescription": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛、黑料网 10 个源。\n0.1.9 更新：整体液态玻璃 UI；详情页 Rex 样式重做（大封面、主演横滑、点主演看全部作品、加载菊花圈）；网速电池跟随菜单显隐；点首页回主页面、右上角回顶部、滑动滚动条；修复分类列表数量不对/刷新内容消失。",
+          "size": 16075395,
+          "version": "0.1.9"
+        },
+        {
           "buildVersion": "9",
           "date": "2026-12-30T00:00:00+08:00",
           "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.8/two-unsigned.ipa",
