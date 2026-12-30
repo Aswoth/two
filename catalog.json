@@ -1,14 +1,24 @@
 {
   "bundleId": "com.pin.two",
-  "history": [],
+  "history": [
+    {
+      "build": 5,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.4/two-unsigned.ipa",
+      "notes": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛 9 个源。",
+      "sha256": "f80bb4d5e2a70dac499e87b69aaf062a83b09d08f9628dbb8abffc34c49f5d7d",
+      "size": 15478401,
+      "version": "0.1.4"
+    }
+  ],
   "latest": {
-    "build": 5,
+    "build": 7,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.4/two-unsigned.ipa",
-    "notes": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛 9 个源。",
-    "sha256": "f80bb4d5e2a70dac499e87b69aaf062a83b09d08f9628dbb8abffc34c49f5d7d",
-    "size": 15478401,
-    "version": "0.1.4"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.6/two-unsigned.ipa",
+    "notes": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛、黑料网 10 个源。",
+    "sha256": "8b7c5593606a6f4eb379d6711628cd702bb9f8a03ec8e942ac6f57efc28d53e2",
+    "size": 15989729,
+    "version": "0.1.6"
   },
   "name": "Two"
 }

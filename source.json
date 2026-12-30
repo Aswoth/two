@@ -7,6 +7,14 @@
       "name": "Two",
       "versions": [
         {
+          "buildVersion": "7",
+          "date": "2026-12-30T00:00:00+08:00",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.6/two-unsigned.ipa",
+          "localizedDescription": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛、黑料网 10 个源。",
+          "size": 15989729,
+          "version": "0.1.6"
+        },
+        {
           "buildVersion": "5",
           "date": "2026-12-30T00:00:00+08:00",
           "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.4/two-unsigned.ipa",
