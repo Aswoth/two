@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "16",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.15 更新：每日大赛按原版精选结构重做（原标签 20 分类、域名轮换自愈）；ONE 首页/发现/点播对齐原版（点播长视频、当月+发布时间）；10 源全部按原版抓法审计抓最新；视频封面横版；ONE 图文看图可返回。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.15/two-unsigned.ipa",
+          "size": 16555153,
+          "sha256": "a87ba265e5767479568e50eb2b592985b8d83535f86b2be55b7deb889f029a08"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "14",
           "date": "2026-12-30",
