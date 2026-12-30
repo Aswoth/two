@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "19",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.18 更新：ONE 默认打开图文、阅读第二、视频第三，日刊三区补满；每日大赛封面解密修复；封面加载提速（解密 10 倍）；后台预取其余 9 源最新内容，切换秒开。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.18/two-unsigned.ipa",
+          "size": 16570308,
+          "sha256": "9477e551037634de5498fa40ff00c00073031476fd711b77dbc888caa2ccd233"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "17",
           "date": "2026-12-30",
