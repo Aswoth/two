@@ -2,6 +2,15 @@
   "bundleId": "com.pin.two",
   "history": [
     {
+      "build": 14,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.13/two-unsigned.ipa",
+      "notes": "0.1.13 更新：修复每日大赛、黑料网拉不到内容（备用域名变入口页中毒，内容校验+新域名池+空结果不缓存）；图标换新套装，深色模式自动切换。",
+      "sha256": "68fab0c4dfcb02959a0121471e1309c2e85616e81ad45c3ee39787ae5427d27a",
+      "size": 16529407,
+      "version": "0.1.13"
+    },
+    {
       "build": 13,
       "date": "2026-12-30",
       "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.12/two-unsigned.ipa",
@@ -75,13 +84,13 @@
     }
   ],
   "latest": {
-    "build": 14,
+    "build": 15,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.13/two-unsigned.ipa",
-    "notes": "0.1.13 更新：修复每日大赛、黑料网拉不到内容（备用域名变入口页中毒，内容校验+新域名池+空结果不缓存）；图标换新套装，深色模式自动切换。",
-    "sha256": "68fab0c4dfcb02959a0121471e1309c2e85616e81ad45c3ee39787ae5427d27a",
-    "size": 16529407,
-    "version": "0.1.13"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.14/two-unsigned.ipa",
+    "notes": "0.1.14 更新：每日大赛按原版精选结构重做（网站原标签 20 分类、域名轮换自愈、长按源名看诊断）；ONE 图文全屏看图可返回（关闭按钮/点按/下拉）。",
+    "sha256": "efa443721144b9477e602dd38e599480c2a7e6fdc01199c46e2e66bff4c65a77",
+    "size": 16553064,
+    "version": "0.1.14"
   },
   "name": "Two"
 }
