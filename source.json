@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "17",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.16 更新：每日大赛解析修复（主题标签变化致 0 条）；ONE 图文竖版单独分区；全源布局学原版（分区两行网格、无大留空）；封面整图不裁头。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.16/two-unsigned.ipa",
+          "size": 16557029,
+          "sha256": "0e8f33f94283175743011c5ccab582e5c3fe440614fe3de13d885a35b6a384e2"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "16",
           "date": "2026-12-30",
