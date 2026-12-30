@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.13",
+          "buildVersion": "14",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.13 更新：修复每日大赛、黑料网拉不到内容（备用域名变入口页中毒，内容校验+新域名池+空结果不缓存）；图标换新套装，深色模式自动切换。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.13/two-unsigned.ipa",
+          "size": 16529407,
+          "sha256": "68fab0c4dfcb02959a0121471e1309c2e85616e81ad45c3ee39787ae5427d27a"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "13",
           "date": "2026-12-30",

@@ -2,6 +2,15 @@
   "bundleId": "com.pin.two",
   "history": [
     {
+      "build": 13,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.12/two-unsigned.ipa",
+      "notes": "0.1.12 更新：修复切源串图/串源、每日大赛没内容；下拉刷新真刷新；切源提速缓存秒显；ONE 图文高清图全宽展示+图集；封面加载/破图修复（糖心封面解密）；UI 背景统一、按钮质感；图标大写 T+深色模式自动切换；画中画回 App 不卡顿。",
+      "sha256": "d3cd2b010dbe6489a19ea4a8440681e6434ce675706a637a6b8b4ec83c12b966",
+      "size": 17605759,
+      "version": "0.1.12"
+    },
+    {
       "build": 12,
       "date": "2026-12-30",
       "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.11/two-unsigned.ipa",
@@ -66,13 +75,13 @@
     }
   ],
   "latest": {
-    "build": 13,
+    "build": 14,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.12/two-unsigned.ipa",
-    "notes": "0.1.12 更新：修复切源串图/串源、每日大赛没内容；下拉刷新真刷新；切源提速缓存秒显；ONE 图文高清图全宽展示+图集；封面加载/破图修复（糖心封面解密）；UI 背景统一、按钮质感；图标大写 T+深色模式自动切换；画中画回 App 不卡顿。",
-    "sha256": "d3cd2b010dbe6489a19ea4a8440681e6434ce675706a637a6b8b4ec83c12b966",
-    "size": 17605759,
-    "version": "0.1.12"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.13/two-unsigned.ipa",
+    "notes": "0.1.13 更新：修复每日大赛、黑料网拉不到内容（备用域名变入口页中毒，内容校验+新域名池+空结果不缓存）；图标换新套装，深色模式自动切换。",
+    "sha256": "68fab0c4dfcb02959a0121471e1309c2e85616e81ad45c3ee39787ae5427d27a",
+    "size": 16529407,
+    "version": "0.1.13"
   },
   "name": "Two"
 }
