@@ -7,6 +7,14 @@
       "name": "Two",
       "versions": [
         {
+          "buildVersion": "8",
+          "date": "2026-12-30T00:00:00+08:00",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.7/two-unsigned.ipa",
+          "localizedDescription": "Two 两个，内置 ONE 一个、黄豆短剧、红果短剧、INSAV、GetAV、SupJav、Perverzija、糖心 Vlog、每日大赛、黑料网 10 个源。\n0.1.7 更新：黑料网封面修复；GetAV/SupJav 按 Rex 模块提取方式对齐，过验证可手动点；Rex 式全速缓冲（点播放立刻全速缓冲当前集到尾、边缓冲边播，不预下载下一集）；播放加载与卡顿优化（红果渐进播放、起播码率封顶、代理预取）。",
+          "size": 16038032,
+          "version": "0.1.7"
+        },
+        {
           "buildVersion": "7",
           "date": "2026-12-30T00:00:00+08:00",
           "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.6/two-unsigned.ipa",
