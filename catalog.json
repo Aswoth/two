@@ -2,6 +2,15 @@
   "bundleId": "com.pin.two",
   "history": [
     {
+      "build": 19,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.18/two-unsigned.ipa",
+      "notes": "0.1.18 更新：ONE 默认打开图文、阅读第二、视频第三，日刊三区补满；每日大赛封面解密修复；封面加载提速（解密 10 倍）；后台预取其余 9 源最新内容，切换秒开。",
+      "sha256": "9477e551037634de5498fa40ff00c00073031476fd711b77dbc888caa2ccd233",
+      "size": 16570308,
+      "version": "0.1.18"
+    },
+    {
       "build": 17,
       "date": "2026-12-30",
       "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.16/two-unsigned.ipa",
@@ -102,13 +111,13 @@
     }
   ],
   "latest": {
-    "build": 19,
+    "build": 22,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.18/two-unsigned.ipa",
-    "notes": "0.1.18 更新：ONE 默认打开图文、阅读第二、视频第三，日刊三区补满；每日大赛封面解密修复；封面加载提速（解密 10 倍）；后台预取其余 9 源最新内容，切换秒开。",
-    "sha256": "9477e551037634de5498fa40ff00c00073031476fd711b77dbc888caa2ccd233",
-    "size": 16570308,
-    "version": "0.1.18"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.21/two-unsigned.ipa",
+    "notes": "0.1.21 更新：黑料网/每日大赛广告条目过滤；竖屏播放按钮全可见；ONE 三页签图文/阅读/视频，视频带子标签；红果注册域名多备选+失败降级，不再整源报错。",
+    "sha256": "66286be85a2b02b5fd529b444858f753a3dcf338651be594d10dccee5a44d286",
+    "size": 16571349,
+    "version": "0.1.21"
   },
   "name": "Two"
 }

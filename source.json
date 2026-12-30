@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.21",
+          "buildVersion": "22",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.21 更新：黑料网/每日大赛广告条目过滤；竖屏播放按钮全可见；ONE 三页签图文/阅读/视频，视频带子标签；红果注册域名多备选+失败降级，不再整源报错。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.21/two-unsigned.ipa",
+          "size": 16571349,
+          "sha256": "66286be85a2b02b5fd529b444858f753a3dcf338651be594d10dccee5a44d286"
+        },
+        {
           "version": "0.1.18",
           "buildVersion": "19",
           "date": "2026-12-30",
