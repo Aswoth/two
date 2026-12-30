@@ -2,6 +2,15 @@
   "bundleId": "com.pin.two",
   "history": [
     {
+      "build": 12,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.11/two-unsigned.ipa",
+      "notes": "0.1.11 更新：真系统画中画（可放大缩小、回桌面有画面）；修复 GetAV 首页报错；点状态栏回顶部（去掉按钮）；黑料网正文图文块+评论、过滤推广噪音。",
+      "sha256": "c9942623cbc0a40c076a459c28261ab5bf7b78c9f08d5590521fe269a66636a1",
+      "size": 16174953,
+      "version": "0.1.11"
+    },
+    {
       "build": 11,
       "date": "2026-12-30",
       "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.10/two-unsigned.ipa",
@@ -57,13 +66,13 @@
     }
   ],
   "latest": {
-    "build": 12,
+    "build": 13,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.11/two-unsigned.ipa",
-    "notes": "0.1.11 更新：真系统画中画（可放大缩小、回桌面有画面）；修复 GetAV 首页报错；点状态栏回顶部（去掉按钮）；黑料网正文图文块+评论、过滤推广噪音。",
-    "sha256": "c9942623cbc0a40c076a459c28261ab5bf7b78c9f08d5590521fe269a66636a1",
-    "size": 16174953,
-    "version": "0.1.11"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.12/two-unsigned.ipa",
+    "notes": "0.1.12 更新：修复切源串图/串源、每日大赛没内容；下拉刷新真刷新；切源提速缓存秒显；ONE 图文高清图全宽展示+图集；封面加载/破图修复（糖心封面解密）；UI 背景统一、按钮质感；图标大写 T+深色模式自动切换；画中画回 App 不卡顿。",
+    "sha256": "d3cd2b010dbe6489a19ea4a8440681e6434ce675706a637a6b8b4ec83c12b966",
+    "size": 17605759,
+    "version": "0.1.12"
   },
   "name": "Two"
 }
