@@ -4,10 +4,10 @@
   "latest": {
     "build": 5,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/playbox-rebuild/releases/download/v0.1.4/two-unsigned.ipa",
-    "notes": "8 个源真实内容、原版分区排版、并行加载进度条、网速电量常驻右上角。红果仍为示例内容。",
-    "sha256": "",
-    "size": 0,
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.4/two-unsigned.ipa",
+    "notes": "8 个源真实内容、原版分区排版、并行加载进度条、网速电量常驻右上角，改名 Two。红果仍为示例内容。",
+    "sha256": "f80bb4d5e2a70dac499e87b69aaf062a83b09d08f9628dbb8abffc34c49f5d7d",
+    "size": 15478401,
     "version": "0.1.4"
   },
   "name": "Two"
