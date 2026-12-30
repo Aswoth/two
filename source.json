@@ -7,6 +7,15 @@
       "name": "Two",
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "12",
+          "date": "2026-12-30",
+          "localizedDescription": "0.1.11 更新：真系统画中画（可放大缩小、回桌面有画面）；修复 GetAV 首页报错；点状态栏回顶部（去掉按钮）；黑料网正文图文块+评论、过滤推广噪音。",
+          "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.11/two-unsigned.ipa",
+          "size": 16174953,
+          "sha256": "c9942623cbc0a40c076a459c28261ab5bf7b78c9f08d5590521fe269a66636a1"
+        },
+        {
           "buildVersion": "11",
           "date": "2026-12-30T00:00:00+08:00",
           "downloadURL": "https://github.com/Aswoth/two/releases/download/v0.1.10/two-unsigned.ipa",

@@ -2,6 +2,15 @@
   "bundleId": "com.pin.two",
   "history": [
     {
+      "build": 11,
+      "date": "2026-12-30",
+      "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.10/two-unsigned.ipa",
+      "notes": "0.1.10 更新：去掉顶部进度条、列表渐进加载提速；选集全部集数二级页；播放资源默认最高画质；分类胶囊流式排布；全源切换加载优化。",
+      "sha256": "c5c276ca47d77f9a4bae83208672f45e5395360aee1d520f602422022ad5f506",
+      "size": 16106660,
+      "version": "0.1.10"
+    },
+    {
       "build": 10,
       "date": "2026-12-30",
       "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.9/two-unsigned.ipa",
@@ -48,13 +57,13 @@
     }
   ],
   "latest": {
-    "build": 11,
+    "build": 12,
     "date": "2026-12-30",
-    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.10/two-unsigned.ipa",
-    "notes": "0.1.10 更新：去掉顶部进度条、列表渐进加载提速；选集全部集数二级页；播放资源默认最高画质；分类胶囊流式排布；全源切换加载优化。",
-    "sha256": "c5c276ca47d77f9a4bae83208672f45e5395360aee1d520f602422022ad5f506",
-    "size": 16106660,
-    "version": "0.1.10"
+    "ipaUrl": "https://github.com/Aswoth/two/releases/download/v0.1.11/two-unsigned.ipa",
+    "notes": "0.1.11 更新：真系统画中画（可放大缩小、回桌面有画面）；修复 GetAV 首页报错；点状态栏回顶部（去掉按钮）；黑料网正文图文块+评论、过滤推广噪音。",
+    "sha256": "c9942623cbc0a40c076a459c28261ab5bf7b78c9f08d5590521fe269a66636a1",
+    "size": 16174953,
+    "version": "0.1.11"
   },
   "name": "Two"
 }
